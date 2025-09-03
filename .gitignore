@@ -1,0 +1,44 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build cache & modules
+bin/
+build/
+dist/
+vendor/
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Go test binary
+*.coverprofile
+
+# Migrations compiled artifacts (keep SQL files!)
+*.tmp
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+docker-data/
+
+# Swagger generated docs
+internal/docs/*
+!internal/docs/README.md
+
+# Env files
+.env
+.env.*

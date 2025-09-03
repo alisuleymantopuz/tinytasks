@@ -1,0 +1,5 @@
+DROP TABLE IF EXISTS task_audit;
+DROP TABLE IF EXISTS inbox;
+DROP TABLE IF EXISTS outbox;
+DROP TABLE IF EXISTS idempotency_keys;
+DROP TABLE IF EXISTS tasks;
